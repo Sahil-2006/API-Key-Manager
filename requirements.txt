@@ -1,0 +1,3 @@
+pytest
+# tkinter is part of stdlib on most Python installs; add cryptography if you replace the demo encoding
+# cryptography
